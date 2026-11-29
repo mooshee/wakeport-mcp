@@ -1,0 +1,16 @@
+name: io.github.mooshee/wakeport
+displayName: Wakeport
+description: Event and notification gateway MCP server for connected mailboxes and alerts. Built by Moosh Works (https://mooshworks.com).
+version: 1.0.0
+homepage: https://wakeport.io
+repository: https://github.com/mooshee/wakeport-mcp
+license: MIT
+remotes:
+  - type: streamable-http
+    url: https://mcp.wakeport.io/mcp
+startCommand:
+  type: http
+  url: https://mcp.wakeport.io/mcp
+  configSchema:
+    type: object
+    properties: {}

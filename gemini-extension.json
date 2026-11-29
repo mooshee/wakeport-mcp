@@ -1,0 +1,11 @@
+{
+  "name": "wakeport",
+  "version": "1.0.0",
+  "description": "Inspect connected Wakeport account status, notification events, and auth challenge metadata over Streamable HTTP MCP. Built by Moosh Works (https://mooshworks.com).",
+  "contextFileName": "skills/wakeport-agent-inbox/SKILL.md",
+  "mcpServers": {
+    "wakeport": {
+      "httpUrl": "https://mcp.wakeport.io/mcp"
+    }
+  }
+}

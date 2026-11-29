@@ -1,0 +1,35 @@
+{
+  "name": "wakeport",
+  "metadata": {
+    "description": "Event and notification gateway MCP server by Moosh Works (https://mooshworks.com).",
+    "version": "1.0.0"
+  },
+  "owner": {
+    "name": "Daniel Hallman",
+    "email": "daniel@mooshworks.com",
+    "url": "https://mooshworks.com"
+  },
+  "plugins": [
+    {
+      "name": "wakeport",
+      "version": "1.0.0",
+      "description": "Event and notification gateway MCP server for connected mailboxes, delivery records, and auth challenge metadata. Built by Moosh Works (https://mooshworks.com).",
+      "author": {
+        "name": "Daniel Hallman",
+        "email": "daniel@mooshworks.com",
+        "url": "https://mooshworks.com"
+      },
+      "homepage": "https://wakeport.io",
+      "repository": "https://github.com/mooshee/wakeport-mcp",
+      "license": "MIT",
+      "keywords": [
+        "mcp",
+        "mcp-server",
+        "email",
+        "notifications",
+        "oauth"
+      ],
+      "source": "./"
+    }
+  ]
+}

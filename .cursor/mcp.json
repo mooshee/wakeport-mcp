@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "wakeport": {
+      "url": "https://mcp.wakeport.io/mcp"
+    }
+  }
+}

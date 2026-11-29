@@ -1,0 +1,52 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "wakeport",
+  "version": "1.0.0",
+  "description": "Event and notification gateway MCP server for connected mailboxes, delivery records, and auth challenge metadata. Built by Moosh Works (https://mooshworks.com).",
+  "author": {
+    "name": "Daniel Hallman",
+    "email": "daniel@mooshworks.com",
+    "url": "https://mooshworks.com"
+  },
+  "homepage": "https://wakeport.io",
+  "repository": "https://github.com/mooshee/wakeport-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "email",
+    "notifications",
+    "oauth"
+  ],
+  "interface": {
+    "displayName": "Wakeport",
+    "shortDescription": "Event and notification gateway",
+    "longDescription": "Connect an authorized Wakeport account over Streamable HTTP MCP to inspect account status, event metadata, delivery records, subscriptions, and pending auth challenges. Built by Moosh Works (https://mooshworks.com). Support: (423) 497-0505.",
+    "developerName": "Daniel Hallman",
+    "category": "Business & Operations",
+    "capabilities": [],
+    "websiteURL": "https://wakeport.io",
+    "privacyPolicyURL": "https://wakeport.io/privacy",
+    "termsOfServiceURL": "https://wakeport.io/terms",
+    "supportURL": "https://wakeport.io/support",
+    "brandColor": "#FF6B4A",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.png",
+    "defaultPrompt": [
+      "Check which Wakeport accounts are connected and active.",
+      "List recent notification events and delivery status for my account.",
+      "Show pending auth challenge metadata for my connected Wakeport account."
+    ]
+  },
+  "extensions": {
+    "com.openai": {
+      "displayName": "Wakeport",
+      "categories": [
+        "Productivity",
+        "Developer Tools"
+      ],
+      "privacyPolicy": "https://wakeport.io/privacy",
+      "termsOfService": "https://wakeport.io/terms"
+    }
+  }
+}
